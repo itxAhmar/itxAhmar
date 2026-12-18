@@ -1,60 +1,44 @@
-# Hi there, I'm Muhammad Ahmar 👋
+# Muhammad Ahmar
 
-### 🎓 BS Artificial Intelligence Student — University of Layyah, Pakistan
+### AI/ML Developer | Python | Computer Vision | Data Structures
 
-I build real things with AI — from smart gate security systems to interactive learning platforms. I learn in public and ship what I learn.
+BS Artificial Intelligence student at the University of Layyah, Pakistan.
+I build Python-based systems in computer vision (number-plate recognition),
+dataset engineering, and interactive learning tools — and I document what
+actually works, including limitations.
 
----
+## Featured projects
 
-## 🚀 Featured Projects
+| Project | Problem | Technology | Status |
+|---|---|---|---|
+| [Gate Security System (NPRS)](https://github.com/itxAhmar/gate-security-system) | University gate vehicle access via number-plate recognition | Python, ONNX Runtime, YOLO/OCR model tiers, heavy accuracy update by [@fouzbuilds](https://github.com/fouzbuilds) | Active flagship; 36 model combinations, CPU/GPU paths |
+| [Pakistani Plate Datasets](https://github.com/itxAhmar/pakistani-plate-datasets) | Scarce public Pakistani plate data for ANPR training | Synthetic generation (seeded, manifest + checksums), YOLO character labels, reproducible splits | Active; real + synthetic sets with provenance/licensing docs |
+| [AlgoVerse — DSA Learning Lab](https://github.com/itxAhmar/AlgoVerse-DSA-Lab) | Making data structures & algorithms visual and interactive | Python/FastAPI backend, interactive visualisations | Active learning platform; [live demo](https://itxahmar.github.io/smart-ds-tutor-live/) |
 
-| Project | What it is |
-|---|---|
-| [University Gate Security System](https://github.com/itxAhmar/gate-security-system) | Number Plate Recognition System (NPRS) v3.6 with ONNX Runtime — smart, secure, seamless campus access. 9 selectable AI models in Settings, heavy accuracy update contributed by [@fouzbuilds](https://github.com/fouzbuilds) |
-| [Gate Login Page](https://github.com/itxAhmar/gate-login-page) | Liquid-glass sign-in experience for the Gate Security System — [live demo](https://itxahmar.github.io/gate-login-page/) |
-| [AlgoVerse — DSA Learning Lab](https://github.com/itxAhmar/AlgoVerse-DSA-Lab) | Interactive Data Structures & Algorithms learning lab with 3D visualizations |
-| [QuizMaster Pro](https://github.com/itxAhmar/QuizMaster-Pro-zip) | Quiz app with username login, built in my daily-projects series |
-| [Railway Ticket Booking](https://github.com/itxAhmar/railway-ticket-booking) | Railway ticket booking app, navy blue & gold design |
-| [TaskFlow Pro](https://github.com/itxAhmar/taskflow-pro) | Task management app, deep purple design |
-| [Travel Planner](https://github.com/itxAhmar/travel-planner) | Travel planning app, sunset orange design |
+## Supporting projects
 
----
+- [QuizMaster Pro](https://github.com/itxAhmar/QuizMaster-Pro-zip) — Flask quiz platform, hashed passwords, seed/runtime data separation and tests
+- [Contact Book System](https://github.com/itxAhmar/contact-book-system) — Python/Tkinter + SQLite desktop app with tests
+- [Gate Login Page](https://github.com/itxAhmar/gate-login-page) — UI demo only (no authentication), [live demo](https://itxahmar.github.io/gate-login-page/)
+- [AI Engineer 20-Day Roadmap](https://github.com/itxAhmar/ai-engineer-20day-roadmap) — interactive study plan with outcomes per phase
 
-## 🛠️ Tech Stack
+## Technical focus
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat&logo=onnx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+Python · Machine Learning · Computer Vision (ANPR/OCR) · FastAPI · ONNX Runtime · SQL/SQLite · Git
 
-**Focus areas:** Machine Learning · Deep Learning · Computer Vision (ANPR) · Generative AI · Data Structures & Algorithms
+Engineering approach: reproducible experiments (seeds, manifests), tested
+functionality, honest status labels (demo vs source vs planned), and clear
+documentation over inflated claims.
 
----
+## Certifications
 
-## 📜 Certifications
-
-- **Google AI Professional Certificate** — Google (all 8 courses)
-- **Google AI Essentials** — Google (Specialization)
+- **Google AI Professional Certificate** — Google
+- **Google AI Essentials** — Google
 - **AI Fundamentals** — IBM
 
 *Currently learning: The Nuts and Bolts of Machine Learning (Google)*
 
----
+## Contact
 
-## 📊 GitHub Stats
-
-![Ahmar's GitHub stats](https://github-readme-stats.vercel.app/api?username=itxAhmar&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itxAhmar&layout=compact&theme=dark)
-
----
-
-## 📫 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahmar-5270b3390)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:muhammad.ahmar.dev@gmail.com)
-
-> "Learn by Exploring. Understand by Visualizing."
+- LinkedIn: https://www.linkedin.com/in/muhammad-ahmar-5270b3390
+- Email: muhammad.ahmar.dev@gmail.com
